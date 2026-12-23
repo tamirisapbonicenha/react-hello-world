@@ -1,5 +1,7 @@
 # Spec: hello-world
 
+**Status:** aprovada
+
 ## 1. Objetivo
 Aplicação React de uma única tela que exibe "Hello World", com testes automatizados e deploy via GitHub Actions.
 

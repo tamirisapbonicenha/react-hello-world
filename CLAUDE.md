@@ -6,8 +6,10 @@ Instruções do projeto `react-hello-world` (React + Vite, Vitest + Testing Libr
 
 Toda feature segue esta ordem, usando os agentes de `.claude/agents/`:
 
-1. **`especificador`** cria `specs/<feature>/spec.md` com critérios de aceite verificáveis.
-2. **`desenvolvedor`** implementa a spec e escreve os testes.
+1. **`especificador`** cria `specs/<feature>/spec.md` com critérios de aceite verificáveis e `**Status:** rascunho`.
+   - **Gate humano:** pare aqui e peça aprovação da spec. Não chame o `desenvolvedor` até que a pessoa mude a linha para `**Status:** aprovada`.
+   - Só a pessoa altera esse campo para `aprovada`. Nunca altere o status por conta própria.
+2. **`desenvolvedor`** implementa a spec e escreve os testes. Ele só começa se o status for `aprovada`.
 3. **`revisor`** revisa contra a spec, roda `npm test` e `npm run build` e grava `specs/<feature>/review.md`.
 4. Se o veredito for **APROVADO**, siga a seção "Entrega via branch e PR".
 
