@@ -5,10 +5,12 @@ export default function App() {
 
   return (
     <>
-      <h1>Hello World</h1>
       <p>{contagem}</p>
       <button type="button" onClick={() => setContagem((c) => c + 1)}>
         Incrementar
+      </button>
+      <button type="button" onClick={() => setContagem((c) => Math.max(0, c - 1))}>
+        Decrementar
       </button>
     </>
   );
