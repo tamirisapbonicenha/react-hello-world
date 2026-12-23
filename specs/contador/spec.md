@@ -1,5 +1,7 @@
 # Spec: contador
 
+**Status:** aprovada
+
 ## 1. Objetivo
 Adicionar à tela principal um botão "Incrementar" que aumenta em 1 um número exibido na tela, começando em 0.
 
